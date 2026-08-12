@@ -1,6 +1,20 @@
 {
-  "name": "open-robotics-simulators",
+  "name": "@pyintel/arc-module-robotics-simulators",
   "version": "1.0.0",
   "description": "ROS 2, Kinematics, URDF/SDF, and Physics Simulation Module for Apex Arc",
-  "author": "Pyintel"
+  "author": "Pyintel",
+  "keywords": [
+    "pyintel-arc-module",
+    "arc-module"
+  ],
+  "files": [
+    "ARC",
+    "skills",
+    "tools",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "echo \"No test specified\"",
+    "build": "echo \"No build required\""
+  }
 }
